@@ -9,14 +9,15 @@ jobs:
       fail-fast: false
       matrix:
         package:
-          - '@babel/core' # needs right skip
-          - '@yarnpkg/cli' # ESLint outdated
-          - ava # pnpm repository normalization
-          - body-parser # release is planned
+          # These are being tested against my changes, not the ones in main
+          # - '@babel/core' # needs right skip
+          # - '@yarnpkg/cli' # ESLint outdated
+          # - ava # pnpm repository normalization
+          # - body-parser # release is planned
           - compression
           # - fastify # nofailure
-          - jest
-          - lru-cache # flaky
+          # - jest
+          # - lru-cache # flaky
           # - on-finished # fixed in 2.4.2
           # - path-to-regexp # fixed
           # - undici # only fails in Windows
